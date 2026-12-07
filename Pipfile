@@ -15,6 +15,7 @@ geocoder = "*"
 psutil = "*"
 notion-client = ">=3.0"
 anyio = ">=4.14.2"
+certifi = ">=2026.10.18"
 
 [dev-packages]
 
