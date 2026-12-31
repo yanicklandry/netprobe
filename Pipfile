@@ -6,7 +6,6 @@ name = "pypi"
 [packages]
 requests = "*"
 pythonping = "*"
-dnspython = "*"
 click = "*"
 pytest = "*"
 pytest-mock = "*"
@@ -14,6 +13,10 @@ tqdm = "*"
 geocoder = "*"
 psutil = "*"
 notion-client = ">=3.0"
+anyio = ">=4.14.2"
+certifi = ">=2026.10.18"
+dnspython = ">=2.9.2"
+urllib3 = ">=2.8.0"
 
 [dev-packages]
 
